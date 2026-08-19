@@ -1,5 +1,7 @@
 # Agentic Loop Factory
 
+![Agentic Loop Factory - Lights Out Automation](docs/hero.jpg)
+
 > **Two fully autonomous AGY skill loops for vibe coders** — one that keeps your existing code healthy, one that ships new ideas from a single command. Zero human intervention required.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-grey.svg)](LICENSE)

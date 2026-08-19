@@ -1,0 +1,32 @@
+{
+  "name": "agentic-loop-factory",
+  "version": "1.0.0",
+  "description": "> **Two fully autonomous AGY skill loops for vibe coders** — one that keeps your existing code healthy, one that ships new ideas from a single command. Zero human intervention required.",
+  "main": "index.js",
+  "bin": {
+    "vibe-loop": "./bin/vibe.js",
+    "audit-loop": "./bin/audit.js"
+  },
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gwaghmar/agentic-loop-factory.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/gwaghmar/agentic-loop-factory/issues"
+  },
+  "homepage": "https://github.com/gwaghmar/agentic-loop-factory#readme",
+  "dependencies": {
+    "chalk": "^6.0.0",
+    "ora": "^9.4.1"
+  }
+}

@@ -1,7 +1,9 @@
-audit-reports/
-*.env
-.DS_Store
 node_modules/
-__pycache__/
-*.pyc
-.venv/
+.DS_Store
+*.log
+.next/
+dist/
+build/
+test-vibe/
+multi-tenant-*/
+-----*/
