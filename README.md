@@ -142,42 +142,37 @@ Goes from an idea typed in one line to a fully deployed, monitored application. 
 **Follow-Up Question Agent (what it looks like):**
 
 ```
-┌─────────────────────────────────────────────────────┐
-│  CLARIFICATION BATCH  (auto-selects in 60s if idle) │
-│  Progress: Stage 1 of 7                             │
-└─────────────────────────────────────────────────────┘
+> ⏳ **CLARIFICATION BATCH** (auto-selects in 60s if idle)
+> **Progress:** Stage 1 of 7
 
-Q1. What core problem does this app solve?
-    [A] Productivity / time saving
-    [B] Communication / collaboration
-    [C] Information / discovery
-    [D] Commerce / transactions
-    → Auto-select in: 58s ⏱
+**Q1. What core problem does this app solve?**
+- [ ] [A] Productivity / time saving
+- [ ] [B] Communication / collaboration
+- [ ] [C] Information / discovery
+- [ ] [D] Commerce / transactions
+> *→ Auto-select in: 58s* ⏱
 
-Q2. Who is the primary target user?
-    ...
+**Q2. Who is the primary target user?**
+...
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  Coming next: [2: Market Research] [3: Architecture Plan]
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+---
+*Coming next: 2. Market Research | 3. System & Design Planner*
 ```
 
 **Progress display during build:**
 
 ```
-╔══════════════════════════════════════════════════════════╗
-║  AGENTIC BUILD LOOP — IN PROGRESS                        ║
-╠══════════════════════════════════════════════════════════╣
-║  ✓ Stage 1: Questions collected (3 auto-selected)        ║
-║  ✓ Stage 2: Market research complete                     ║
-║  ● Stage 3: Building execution plan...                   ║
-║  ○ Stage 4: Build                                        ║
-║  ○ Stage 5: Test & Risk Gate                             ║
-║  ○ Stage 6: Deploy                                       ║
-║  ○ Stage 7: Monitor                                      ║
-╠══════════════════════════════════════════════════════════╣
-║  Elapsed: 4m 32s    Est. remaining: ~18m                 ║
-╚══════════════════════════════════════════════════════════╝
+> 🚀 **AGENTIC BUILD LOOP — IN PROGRESS**
+
+- [x] Stage 1: Questions collected (3 auto-selected)
+- [x] Stage 2: Market research complete
+- [ ] Stage 3: Building execution plan...
+- [ ] Stage 4: Build
+- [ ] Stage 5: Test & Risk Gate
+- [ ] Stage 6: Deploy
+- [ ] Stage 7: Monitor
+
+*Elapsed: 4m 32s | Est. remaining: ~18m*
 ```
 
 **Configuration:**
