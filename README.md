@@ -133,9 +133,9 @@ Goes from an idea typed in one line to a fully deployed, monitored application. 
 | 🚀 Kickoff | Parses `/build` or `/vibe` command, extracts app name |
 | ❓ Follow-Up Questions | Shows ALL questions as a batch with progress bar. 60s auto-select timer. Previews upcoming questions |
 | 🔬 Market Research | Competitor analysis, market gaps, demand validation, pricing, existing libraries |
-| 🗺️ Execution Planner | Architecture, tech stack, task breakdown, effort estimate |
+| 🗺️ System & Design Planner | Enforces **Vibe Stacks** (Next.js, Vercel, Supabase). Plans AI-native components (Chat UI) & explicit Design System. |
 | 🤖 AI Build Agent | Full frontend + backend + DB + tests + docs. No placeholders |
-| ◇ Auto Risk Gate | Confidence score ≥ 80% → auto deploy. < 80% → loops back to Build |
+| ◇ Auto Risk Gate | Verifies Vibe Constraints. Confidence score ≥ 80% → auto deploy. < 80% → loops back to Build |
 | 🌍 PROD / Deploy | Live URL generated automatically |
 | 📊 Monitor & Feedback | Tracks errors and usage. Post-ship questions after 48h → next iteration |
 
@@ -257,6 +257,7 @@ agentic-loop-factory/
 | Principle | Detail |
 |---|---|
 | **Zero human intervention** | Both loops run start to finish without asking for confirmation |
+| **Vibe-Native by Default** | System Planner explicitly defaults to Serverless/Edge (Vercel, Supabase) and integrates AI-native components. |
 | **Auto-rollback on failure** | If validation fails, changes are reverted automatically |
 | **Full audit trail** | Every action is logged — what changed, why, and when |
 | **Configurable strictness** | Environment variables control risk tolerance and scheduling |
