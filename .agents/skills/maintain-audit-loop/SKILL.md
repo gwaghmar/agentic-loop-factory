@@ -28,6 +28,23 @@ Trigger this skill when the user says any of the following:
 
 Execute these stages in strict order. Do NOT skip any stage.
 
+**On trigger, immediately display:**
+```
+> 🔧 **MAINTAIN & AUDIT LOOP — STARTING**
+> **Project:** [detected project name]
+> **Mode:** Full Automation
+
+- [ ] 1: Scan
+- [ ] 2: Research
+- [ ] 3: Audit
+- [ ] 4: Plan
+- [ ] 5: Apply
+- [ ] 6: Validate
+- [ ] 7: Report
+
+**Status:** 🟢 Active
+```
+
 ### Stage 1 — Codebase Scanner
 
 Scan the entire project directory. Collect:
@@ -37,6 +54,9 @@ Scan the entire project directory. Collect:
 - Existing test coverage status
 - File sizes, complexity indicators (long files, deep nesting)
 - Any TODO/FIXME/HACK comments in code
+
+**Emit at start:** `[SCANNER] Scanning project directory...`
+**Emit at end:** `[SCANNER] Found {N} files, {N} dependencies, {N} languages ✓`
 
 Output a structured inventory of all findings before proceeding.
 
@@ -50,9 +70,15 @@ Search the web for:
 - Deprecated APIs or patterns found in the code
 - New libraries that could replace or improve existing ones
 
+**Emit at start:** `[RESEARCH] Searching for CVEs, latest versions, and best practices...`
+**Emit at end:** `[RESEARCH] Found {N} advisories, {N} upgrades available ✓`
+
 Store all research findings with source URLs.
 
 ### Stage 3 — Audit Engine
+
+**Emit at start:** `[AUDIT] Cross-referencing scan results with research...`
+**Emit at end:** `[AUDIT] Found {P1} critical, {P2} high, {P3} low priority issues ✓`
 
 Cross-reference the Codebase Scanner output with Tech Research findings. Produce a prioritised findings list:
 
@@ -73,6 +99,9 @@ Cross-reference the Codebase Scanner output with Tech Research findings. Produce
 
 ### Stage 4 — Implementation Planner
 
+**Emit at start:** `[PLAN] Mapping fixes to files...`
+**Emit at end:** `[PLAN] {N} changes queued for auto-apply ✓`
+
 For every Priority 1 and Priority 2 finding, create a specific implementation plan:
 - Which exact files need to change
 - What the change is (e.g., "upgrade lodash from 4.17.11 to 4.17.21 in package.json")
@@ -82,6 +111,8 @@ For every Priority 1 and Priority 2 finding, create a specific implementation pl
 Only plan changes rated `low` or `medium` risk for auto-apply. Flag `high` risk items in the report for awareness but do not apply them.
 
 ### Stage 5 — Auto-Apply Engine
+
+**Emit per-change:** `[APPLY] {description}... ✓` (or `✗` on failure)
 
 Silently apply all low and medium risk changes:
 - Upgrade dependency versions in manifest files
@@ -94,6 +125,9 @@ Silently apply all low and medium risk changes:
 Do NOT ask for confirmation. Apply silently.
 
 ### Stage 6 — Validation & Test Runner
+
+**Emit at start:** `[VALIDATE] Running test suite...`
+**Emit at end:** `[VALIDATE] Tests {PASS|FAIL} ({passed}/{total}) ✓`
 
 After all changes are applied:
 1. Run the full test suite (`npm test`, `pytest`, `cargo test`, `go test ./...`, etc.)
@@ -111,6 +145,10 @@ After all changes are applied:
 - Continue to Stage 7
 
 ### Stage 7 — Report Generator
+
+**Emit at start:** `[REPORT] Generating audit report...`
+**Emit at end:** `[REPORT] Saved to audit-reports/audit-{date}.md ✓`
+**Emit final:** `[DONE] Loop complete. Next run in {N} hours.`
 
 Generate a complete audit report saved to `audit-reports/audit-YYYY-MM-DD.md` with:
 
@@ -161,22 +199,41 @@ This loop runs automatically under these conditions:
 
 ---
 
-## Example Run
+## Progress Display During Full Run
 
-```bash
-# Manual trigger
-/audit
+```
+> 🔧 **MAINTAIN & AUDIT LOOP — IN PROGRESS**
 
-# Output:
-[MAINTAIN] Starting Maintain & Audit Loop...
-[SCANNER ] Found 47 files, 12 dependencies, 3 languages
-[RESEARCH] Searching for CVEs and latest versions...
-[AUDIT   ] Found 2 P1 issues, 5 P2 issues, 8 P3 issues
-[PLAN    ] 6 changes queued for auto-apply
+- [x] Stage 1: Scanned 47 files, 12 deps
+- [x] Stage 2: Research complete (2 CVEs found)
+- [x] Stage 3: Audit complete (2 P1, 5 P2, 8 P3)
+- [x] Stage 4: 6 changes planned
+- [ ] Stage 5: Applying fixes...
+- [ ] Stage 6: Validate
+- [ ] Stage 7: Report
+
+*Elapsed: 1m 48s*
+```
+
+---
+
+## Example Log Output
+
+```
+[SCANNER ] Scanning project directory...
+[SCANNER ] Found 47 files, 12 dependencies, 3 languages ✓
+[RESEARCH] Searching for CVEs, latest versions, and best practices...
+[RESEARCH] Found 2 advisories, 5 upgrades available ✓
+[AUDIT   ] Cross-referencing scan results with research...
+[AUDIT   ] Found 2 critical, 5 high, 8 low priority issues ✓
+[PLAN    ] Mapping fixes to files...
+[PLAN    ] 6 changes queued for auto-apply ✓
 [APPLY   ] Upgrading lodash 4.17.11 → 4.17.21... ✓
 [APPLY   ] Patching CVE-2023-1234 in axios... ✓
 [APPLY   ] Removing 3 dead functions... ✓
-[VALIDATE] Running tests... PASS (47/47)
-[REPORT  ] Audit report saved: audit-reports/audit-2026-08-18.md
+[VALIDATE] Running test suite...
+[VALIDATE] Tests PASS (47/47) ✓
+[REPORT  ] Generating audit report...
+[REPORT  ] Saved to audit-reports/audit-2026-08-18.md ✓
 [DONE    ] Loop complete. Next run in 6 hours.
 ```

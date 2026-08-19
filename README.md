@@ -81,19 +81,23 @@ AUDIT_REPORT_DIR=./audit-reports  # Where to save reports
 AUDIT_AUTO_APPLY=true        # Set false for report-only mode
 ```
 
-**Example output:**
+**Example log output:**
 
 ```
-[MAINTAIN] Starting Maintain & Audit Loop...
-[SCANNER ] Found 47 files, 12 dependencies, 3 languages
-[RESEARCH] Searching for CVEs and latest versions...
-[AUDIT   ] Found 2 P1 issues, 5 P2 issues, 8 P3 issues
-[PLAN    ] 6 changes queued for auto-apply
+[SCANNER ] Scanning project directory...
+[SCANNER ] Found 47 files, 12 dependencies, 3 languages ✓
+[RESEARCH] Searching for CVEs, latest versions, and best practices...
+[RESEARCH] Found 2 advisories, 5 upgrades available ✓
+[AUDIT   ] Cross-referencing scan results with research...
+[AUDIT   ] Found 2 critical, 5 high, 8 low priority issues ✓
+[PLAN    ] Mapping fixes to files...
+[PLAN    ] 6 changes queued for auto-apply ✓
 [APPLY   ] Upgrading lodash 4.17.11 → 4.17.21... ✓
 [APPLY   ] Patching CVE-2023-1234 in axios... ✓
 [APPLY   ] Removing 3 dead functions... ✓
-[VALIDATE] Running tests... PASS (47/47)
-[REPORT  ] Audit report saved: audit-reports/audit-2026-08-18.md
+[VALIDATE] Running test suite...
+[VALIDATE] Tests PASS (47/47) ✓
+[REPORT  ] Saved to audit-reports/audit-2026-08-18.md ✓
 [DONE    ] Loop complete. Next run in 6 hours.
 ```
 

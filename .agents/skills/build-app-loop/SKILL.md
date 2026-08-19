@@ -127,6 +127,9 @@ Run the following research autonomously (do not ask the user):
 
 Output a Market Research Summary before proceeding to Stage 3.
 
+**Emit at start:** `[RESEARCH] Running competitor analysis, demand validation, pricing...`
+**Emit at end:** `[RESEARCH] Market research complete. {N} competitors found, {N} libraries identified ✓`
+
 ---
 
 ### Stage 3 — System & Design Planner
@@ -148,6 +151,9 @@ Produce the following:
 7. **Design & Copy System** — Define strict UI component library (e.g., shadcn/ui), color palettes, typography, and brand voice guidelines to avoid "AI slop".
 
 Display the plan before starting Stage 4.
+
+**Emit at start:** `[PLANNER] Building execution blueprint (Vibe constraints active)...`
+**Emit at end:** `[PLANNER] Plan ready. Stack: {stack}. Complexity: {level}. {N} tasks queued ✓`
 
 ---
 
@@ -208,6 +214,10 @@ HIGH RISK (score < 80% OR blast radius > 0) → Loop back to Stage 4 with error 
 ```
 
 If looping back to Stage 4, pass the exact error output so the Build Agent can fix it.
+
+**Emit at start:** `[GATE] Running validation pipeline...`
+**Emit at end (pass):** `[GATE] Confidence: {score}%. Blast radius: 0. Result: DEPLOY ✓`
+**Emit at end (fail):** `[GATE] Confidence: {score}%. Result: RETRY. Looping back to Stage 4 ✗`
 
 ---
 
