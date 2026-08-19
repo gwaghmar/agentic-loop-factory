@@ -127,11 +127,17 @@ Output a Market Research Summary before proceeding to Stage 3.
 
 ---
 
-### Stage 3 — Execution Planner
+### Stage 3 — System & Design Planner
 
-Based on the answers from Stage 1 and research from Stage 2, produce:
+Based on the answers from Stage 1 and research from Stage 2, produce a strict execution blueprint.
 
-1. **Architecture Decision** — Chosen tech stack with justification
+**Vibe Coding Constraints:**
+- **Dynamic Serverless Ecosystem:** Do not statically default to Vercel/Supabase. Actively evaluate the modern Serverless/Edge/BaaS ecosystem (e.g., Cloudflare Pages, Railway, Neon, Convex, Turso, Supabase, Vercel) to pick the best fit for the app.
+- **Enterprise Ban:** Do NOT recommend heavy enterprise infrastructure (e.g., Azure VMs, AWS ECS, Kubernetes) for new projects. Use Serverless and Edge architectures.
+- **AI-Native Components:** If building an AI app, proactively plan for chat rendering interfaces (e.g., Vercel AI SDK `useChat`), streaming UIs, and agent tool-calling modules.
+
+Produce the following:
+1. **Architecture Decision** — Chosen tech stack adhering to Vibe constraints.
 2. **Feature Scope (MVP)** — Minimal set of features to ship a working v1
 3. **File Structure** — Complete directory tree of the project
 4. **Task Breakdown** — Ordered list of implementation tasks
@@ -161,7 +167,8 @@ Build the complete application following the plan from Stage 3:
 - All UI must have real data, not "Lorem ipsum"
 - All API endpoints must have real logic, not stub returns
 - Test coverage must be ≥ 70%
-- **Anti-Slop Copywriting:** Never use words like "delve," "unleash," "elevate," or "seamless." Ban excessive use of em-dashes. Use concise, human-sounding copy.
+- **Emil Kowalski Design Engineering:** Enforce advanced micro-interactions, spring animations (`framer-motion`), and strict typographic hierarchies. Use high-end libraries like `sonner`, `vaul`, and `shadcn/ui`.
+- **AI Humanizer Copywriting:** Employ a multi-pass workflow to strip out "robot voice" by adjusting stylometrics (burstiness and perplexity). Explicitly ban tells like "delve," "unleash," "elevate," "seamless," "furthermore," and excessive em-dashes.
 - **UI/UX Enforcement:** Do not invent ad-hoc colors or raw CSS. Strictly adhere to the component library and Design System defined in Stage 3.
 
 Display build progress:
@@ -190,6 +197,9 @@ Run the full validation pipeline:
 ```
 Confidence Score = (tests_passing / tests_total) × 100
 Blast Radius     = estimated users affected if this breaks
+
+# Vibe Constraints Validation
+If the Build Agent hallucinated raw CSS, deviated from the Design System, or planned heavy legacy infrastructure (e.g. Azure VM instead of Vercel), deduct 50 points from Confidence Score.
 
 LOW RISK  (score ≥ 80%, blast radius = 0) → Auto-deploy immediately
 HIGH RISK (score < 80% OR blast radius > 0) → Loop back to Stage 4 with error details
