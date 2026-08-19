@@ -30,19 +30,19 @@ Execute these stages in strict order. Do NOT skip any stage.
 
 **On trigger, immediately display:**
 ```
-> 🔧 **MAINTAIN & AUDIT LOOP — STARTING**
-> **Project:** [detected project name]
-> **Mode:** Full Automation
+MAINTAIN & AUDIT LOOP - STARTING
+Project: [detected project name]
+Mode: Full Automation
 
-- [ ] 1: Scan
-- [ ] 2: Research
-- [ ] 3: Audit
-- [ ] 4: Plan
-- [ ] 5: Apply
-- [ ] 6: Validate
-- [ ] 7: Report
+[ ] 1: Scan
+[ ] 2: Research
+[ ] 3: Audit
+[ ] 4: Plan
+[ ] 5: Apply
+[ ] 6: Validate
+[ ] 7: Report
 
-**Status:** 🟢 Active
+Status: Active
 ```
 
 ### Stage 1 — Codebase Scanner
@@ -202,17 +202,17 @@ This loop runs automatically under these conditions:
 ## Progress Display During Full Run
 
 ```
-> 🔧 **MAINTAIN & AUDIT LOOP — IN PROGRESS**
+MAINTAIN & AUDIT LOOP - IN PROGRESS
 
-- [x] Stage 1: Scanned 47 files, 12 deps
-- [x] Stage 2: Research complete (2 CVEs found)
-- [x] Stage 3: Audit complete (2 P1, 5 P2, 8 P3)
-- [x] Stage 4: 6 changes planned
-- [ ] Stage 5: Applying fixes...
-- [ ] Stage 6: Validate
-- [ ] Stage 7: Report
+[x] Stage 1: Scanned 47 files, 12 deps
+[x] Stage 2: Research complete (2 CVEs found)
+[x] Stage 3: Audit complete (2 P1, 5 P2, 8 P3)
+[x] Stage 4: 6 changes planned
+[ ] Stage 5: Applying fixes...
+[ ] Stage 6: Validate
+[ ] Stage 7: Report
 
-*Elapsed: 1m 48s*
+Elapsed: 1m 48s
 ```
 
 ---

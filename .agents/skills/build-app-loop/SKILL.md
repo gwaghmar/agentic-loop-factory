@@ -37,19 +37,19 @@ Parse the command and extract:
 
 Display a startup banner:
 ```
-> 🚀 **AGENTIC BUILD LOOP — STARTING**
-> **App:** [name]
-> **Mode:** Full Automation
+AGENTIC BUILD LOOP - STARTING
+App: [name]
+Mode: Full Automation
 
-- [ ] 1: Questions
-- [ ] 2: Research
-- [ ] 3: Plan
-- [ ] 4: Build
-- [ ] 5: Test
-- [ ] 6: Deploy
-- [ ] 7: Monitor
+[ ] 1: Questions
+[ ] 2: Research
+[ ] 3: Plan
+[ ] 4: Build
+[ ] 5: Test
+[ ] 6: Deploy
+[ ] 7: Monitor
 
-**Status:** 🟢 Active
+Status: Active
 ```
 
 ---
@@ -60,46 +60,45 @@ Display ALL questions as a single batch with a visible progress tracker and prev
 
 **Display format:**
 ```
-> ⏳ **CLARIFICATION BATCH** (auto-selects in 60s if idle)
-> **Progress:** Stage 1 of 7
+CLARIFICATION BATCH (auto-selects in 60s if idle)
+Progress: Stage 1 of 7
 
-**Q1. What core problem does this app solve?**
-- [ ] [A] Productivity / time saving
-- [ ] [B] Communication / collaboration
-- [ ] [C] Information / discovery
-- [ ] [D] Commerce / transactions
-> *→ Auto-select in: 58s* ⏱
+Q1. What core problem does this app solve?
+  [A] Productivity / time saving
+  [B] Communication / collaboration
+  [C] Information / discovery
+  [D] Commerce / transactions
+  Auto-select in: 58s
 
-**Q2. Who is the primary target user?**
-- [ ] [A] Consumers (B2C)
-- [ ] [B] Small businesses (SMB)
-- [ ] [C] Enterprises
-- [ ] [D] Developers / technical users
-> *→ Auto-select in: 58s* ⏱
+Q2. Who is the primary target user?
+  [A] Consumers (B2C)
+  [B] Small businesses (SMB)
+  [C] Enterprises
+  [D] Developers / technical users
+  Auto-select in: 58s
 
-**Q3. What is the primary platform?**
-- [ ] [A] Web app (browser)
-- [ ] [B] Mobile app (iOS/Android)
-- [ ] [C] CLI tool
-- [ ] [D] API / backend only
-> *→ Auto-select in: 58s* ⏱
+Q3. What is the primary platform?
+  [A] Web app (browser)
+  [B] Mobile app (iOS/Android)
+  [C] CLI tool
+  [D] API / backend only
+  Auto-select in: 58s
 
-**Q4. Tech stack preference?**
-- [ ] [A] Let the agent decide (recommended)
-- [ ] [B] React + Node.js
-- [ ] [C] Next.js + Python
-- [ ] [D] Vue + FastAPI
-> *→ Auto-select in: 58s* ⏱
+Q4. Tech stack preference?
+  [A] Let the agent decide (recommended)
+  [B] React + Node.js
+  [C] Next.js + Python
+  [D] Vue + FastAPI
+  Auto-select in: 58s
 
-**Q5. Monetization model?**
-- [ ] [A] Free / open source
-- [ ] [B] Freemium
-- [ ] [C] Subscription (SaaS)
-- [ ] [D] One-time purchase
-> *→ Auto-select in: 58s* ⏱
+Q5. Monetization model?
+  [A] Free / open source
+  [B] Freemium
+  [C] Subscription (SaaS)
+  [D] One-time purchase
+  Auto-select in: 58s
 
----
-*Coming next: 2. Market Research | 3. System & Design Planner*
+Coming next: 2. Market Research | 3. System & Design Planner
 ```
 
 **Auto-select rules:**
@@ -251,21 +250,21 @@ After deployment, set up ongoing monitoring:
 
 **Post-ship Follow-Up Question Agent (runs after 48 hours of live usage):**
 ```
-> 📊 **POST-SHIP REVIEW** (auto-selects in 60s if idle)
-> **App:** [name] — Live for 48 hours
+POST-SHIP REVIEW (auto-selects in 60s if idle)
+App: [name] - Live for 48 hours
 
-**Q1. Is the app solving the intended problem?**
-- [ ] [A] Yes — working as expected
-- [ ] [B] Partially — some things need improving
-- [ ] [C] No — needs a different approach
-> *→ Auto-select: [A] in 60s* ⏱
+Q1. Is the app solving the intended problem?
+  [A] Yes - working as expected
+  [B] Partially - some things need improving
+  [C] No - needs a different approach
+  Auto-select: [A] in 60s
 
-**Q2. What should be improved or added next?**
-- [ ] [A] Performance / speed
-- [ ] [B] New features
-- [ ] [C] Better UX / design
-- [ ] [D] Nothing — it's good
-> *→ Auto-select: [D] in 60s* ⏱
+Q2. What should be improved or added next?
+  [A] Performance / speed
+  [B] New features
+  [C] Better UX / design
+  [D] Nothing - it's good
+  Auto-select: [D] in 60s
 ```
 
 Based on post-ship answers, loop back to **Stage 3 (Execution Planner)** for the next iteration.
@@ -275,17 +274,17 @@ Based on post-ship answers, loop back to **Stage 3 (Execution Planner)** for the
 ## Progress Display During Full Run
 
 ```
-> 🚀 **AGENTIC BUILD LOOP — IN PROGRESS**
+AGENTIC BUILD LOOP - IN PROGRESS
 
-- [x] Stage 1: Questions collected (3 auto-selected)
-- [x] Stage 2: Market research complete
-- [ ] Stage 3: Building execution plan...
-- [ ] Stage 4: Build
-- [ ] Stage 5: Test & Risk Gate
-- [ ] Stage 6: Deploy
-- [ ] Stage 7: Monitor
+[x] Stage 1: Questions collected (3 auto-selected)
+[x] Stage 2: Market research complete
+[ ] Stage 3: Building execution plan...
+[ ] Stage 4: Build
+[ ] Stage 5: Test & Risk Gate
+[ ] Stage 6: Deploy
+[ ] Stage 7: Monitor
 
-*Elapsed: 4m 32s | Est. remaining: ~18m*
+Elapsed: 4m 32s | Est. remaining: ~18m
 ```
 
 ---
