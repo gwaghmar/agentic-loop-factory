@@ -137,6 +137,7 @@ Based on the answers from Stage 1 and research from Stage 2, produce:
 4. **Task Breakdown** — Ordered list of implementation tasks
 5. **Estimated Complexity** — Simple / Medium / Complex
 6. **Third-party integrations** — Auth provider, database, hosting, payment (if applicable)
+7. **Design & Copy System** — Define strict UI component library (e.g., shadcn/ui), color palettes, typography, and brand voice guidelines to avoid "AI slop".
 
 Display the plan before starting Stage 4.
 
@@ -160,6 +161,8 @@ Build the complete application following the plan from Stage 3:
 - All UI must have real data, not "Lorem ipsum"
 - All API endpoints must have real logic, not stub returns
 - Test coverage must be ≥ 70%
+- **Anti-Slop Copywriting:** Never use words like "delve," "unleash," "elevate," or "seamless." Ban excessive use of em-dashes. Use concise, human-sounding copy.
+- **UI/UX Enforcement:** Do not invent ad-hoc colors or raw CSS. Strictly adhere to the component library and Design System defined in Stage 3.
 
 Display build progress:
 ```
